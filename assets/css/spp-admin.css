@@ -1,0 +1,8 @@
+/* Minimal admin CSS with spp_ prefix in classes expected on markup */
+.spp-admin h1 {
+    font-size: 24px;
+    color: #0073aa;
+}
+.wrap .spp-admin .description {
+    margin-bottom: 16px;
+}
